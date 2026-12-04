@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">فیلو پرو</string>
+    <string name="app_tagline">مبدل هوشمند، آفلاین و امن فایل‌ها</string>
+    <string name="double_back_exit_message">برای خروج، یک بار دیگر دکمه بازگشت را بزنید</string>
+    <string name="cd_filee_logo">نشان‌واره برنامه فیلو پرو</string>
+    <string name="splash_version_label">نسخه %1$s</string>
+</resources>

@@ -1,0 +1,33 @@
+<resources>
+    <string name="settings_title">تنظیمات و درباره ما</string>
+    <string name="settings_back_cd">بازگشت به صفحه اصلی</string>
+    <string name="settings_theme_title">پوسته ظاهری برنامه</string>
+    <string name="settings_theme_subtitle">حالت نمایش روشن، تاریک یا هماهنگ با تنظیمات سیستم را انتخاب کنید.</string>
+    <string name="settings_theme_system">خودکار</string>
+    <string name="settings_theme_light">روشن</string>
+    <string name="settings_theme_dark">تاریک</string>
+    <string name="settings_dynamic_color_title">رنگ پویا (هماهنگ با تصویر زمینه)</string>
+    <string name="settings_dynamic_color_subtitle">در صورت غیرفعال بودن، پالت رنگی اختصاصی فیلو پرو حفظ می‌شود.</string>
+    <string name="settings_about_title">درباره %1$s</string>
+    <string name="settings_about_privacy_note">تمامی تبدیل‌های تصویر، ویدیو، صدا، PDF، آرشیو و اسناد به‌صورت کاملاً آفلاین و بدون ارسال فایل روی دستگاه انجام می‌شود.</string>
+    <string name="settings_label_developer">توسعه‌دهنده</string>
+    <string name="settings_label_manager">مدیر فنی و محصول</string>
+    <string name="settings_label_version">نسخه برنامه</string>
+    <string name="settings_label_package">شناسه بسته</string>
+    <string name="settings_package_cd">شناسه بسته برنامه</string>
+    <string name="settings_support_title">پشتیبانی و مایکت</string>
+    <string name="settings_support_subtitle">برای ارسال بازخورد یا گزارش خطا می‌توانید مستقیماً از طریق دکمه پشتیبانی یا صفحه مایکت اقدام کنید.</string>
+    <string name="settings_support_email_btn">ارسال پیام به پشتیبانی</string>
+    <string name="settings_support_email_subject">پشتیبانی فیلو پرو (نسخه %1$s)</string>
+    <string name="settings_support_email_body">سلام تیم پشتیبانی،\n</string>
+    <string name="settings_support_email_missing">برنامه‌ای برای ارسال ایمیل روی دستگاه یافت نشد.</string>
+    <string name="settings_myket_comment_btn">ثبت نظر در مایکت</string>
+    <string name="settings_myket_comment_missing">اپلیکیشن مایکت برای ثبت نظر روی دستگاه یافت نشد.</string>
+    <string name="settings_myket_apps_btn">دیگر برنامه‌های ما</string>
+    <string name="settings_myket_apps_missing">مرورگر یا مایکت برای باز کردن صفحه توسعه‌دهنده یافت نشد.</string>
+    <string name="settings_licenses_title">شفافیت و مجوزها</string>
+    <string name="settings_licenses_subtitle">فیلو پرو با احترام به حریم خصوصی به‌صورت کاملاً آفلاین عمل می‌کند و از اجزای متن‌باز زیر بهره می‌برد.</string>
+    <string name="settings_licenses_btn">مشاهده مجوزهای متن‌باز</string>
+    <string name="settings_licenses_dialog_title">مجوزهای متن‌باز</string>
+    <string name="settings_licenses_close">بستن</string>
+</resources>

@@ -1,0 +1,15 @@
+<resources>
+    <string name="home_version_chip">v%1$s</string>
+    <string name="home_settings_cd">تنظیمات و درباره ما</string>
+    <string name="home_today_jalali">امروز: %1$s</string>
+    <string name="home_hero_title">به فیلو پرو خوش آمدید</string>
+    <string name="home_hero_subtitle">همراه بومی، دقیق و کاملاً آفلاین برای تبدیل حرفه‌ای فایل‌ها روی دستگاه شما با حفظ کامل حریم خصوصی.</string>
+    <string name="home_card_offline_title">کارکرد کاملاً آفلاین و خصوصی</string>
+    <string name="home_card_offline_desc">فیلو پرو بدون نیاز به اینترنت اجرا می‌شود و هیچ‌یک از فایل‌های شما به سرور خارجی ارسال نمی‌شود.</string>
+    <string name="home_card_persian_title">تقویم شمسی و چیدمان بومی فارسی</string>
+    <string name="home_card_persian_desc">تاریخ رسمی جلالی، ارقام فارسی و رابط راست‌به‌چپ برای تجربه خوانا و دقیق روی اندروید آماده شده است.</string>
+    <string name="home_card_appearance_title">پوسته شخصی‌سازی‌شده و پشتیبانی مستقیم</string>
+    <string name="home_card_appearance_desc">می‌توانید ظاهر روشن یا تاریک برنامه را تنظیم کنید و در صورت نیاز با تیم پشتیبانی در ارتباط باشید.</string>
+    <string name="home_open_settings_cta">تنظیمات و درباره ما</string>
+    <string name="home_version_accessibility">نسخه %1$s</string>
+</resources>

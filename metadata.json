@@ -1,0 +1,6 @@
+{
+  "name": "فیلو پرو",
+  "description": "فیلو پرو — مبدل جامع و آفلاین فایل‌ها با رابط فارسی راست‌به‌چپ، تقویم جلالی و پردازش امن روی دستگاه",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
